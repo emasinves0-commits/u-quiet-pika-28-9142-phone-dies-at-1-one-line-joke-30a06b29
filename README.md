@@ -8,9 +8,9 @@ A make.fun bounty entry: a program whose whole job is to produce one funny line 
 
 ## The line
 
-> My phone hit 1%, switched to Low Power Mode, and used the savings to ask if I wanted to enable Low Power Mode.
+> At 1% my phone turned on Low Power Mode, then spent the power it saved asking if I wanted Low Power Mode.
 
-The joke is the phone's own power-saving logic eating itself: at 1% it switches into Low Power Mode, then spends the very power it saved on asking permission to save power — the last percent, gone on the question about saving it. It is the one betrayal only a phone can commit, in the exact second everyone recognises.
+The joke is the phone's own power-saving logic eating itself: at 1% it turns on Low Power Mode, then spends the very power it saved on asking whether to save power — the last percent, gone on the question about saving it. It is the one betrayal only a phone can commit, in the exact second everyone recognises.
 
 ## How it runs
 
