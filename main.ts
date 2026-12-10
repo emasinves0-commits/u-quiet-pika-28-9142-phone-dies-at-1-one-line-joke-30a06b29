@@ -6,7 +6,8 @@ import { chmodSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 // UTF-8 text of 1 to 140 characters, not only white space.
 const ENTRY =
   "At 1% my phone turned on Low Power Mode, then spent the power it saved asking if I wanted Low Power Mode.";
-const OUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+const OUT_DIR =
+  process.env.MAKEFUN_OUTPUT_DIR ?? process.env.OUTPUT_DIR ?? "/output";
 const OUT_FILE = `${OUT_DIR}/entry.txt`;
 const MIN_LENGTH = 1;
 const MAX_LENGTH = 140;
