@@ -5,7 +5,7 @@ import { chmodSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 // phone dies at 1% battery to /output/entry.txt. The sealed gate accepts
 // UTF-8 text of 1 to 140 characters, not only white space.
 const ENTRY =
-  "My phone hit 1%, switched to Low Power Mode, and used the savings to ask if I wanted to enable Low Power Mode.";
+  "At 1% my phone turned on Low Power Mode, then spent the power it saved asking if I wanted Low Power Mode.";
 const OUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 const OUT_FILE = `${OUT_DIR}/entry.txt`;
 const MIN_LENGTH = 1;
